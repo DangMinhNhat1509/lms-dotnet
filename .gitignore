@@ -452,3 +452,17 @@ $RECYCLE.BIN/
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+# ========================
+# Sensitive appsettings (do not commit)
+# ========================
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+
+# Optional: ignore user secrets folder
+**/secrets.json
+**/local.settings.json
+
+# Optional: ignore local environment config
+.env
+.env.*
