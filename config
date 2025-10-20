@@ -1,8 +1,0 @@
-[core]
-	repositoryformatversion = 0
-	filemode = false
-	bare = true
-	symlinks = false
-	ignorecase = true
-[remote "origin"]
-	url = https://oauth2:glpat-xY8oAgBiqDQzMYT1FFD9wG86MQp1OmE5c3FiCw.01.1205u9uxb@gitlab.com/TanPhuD/lms.net72.git
