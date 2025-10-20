@@ -1,0 +1,18 @@
+# pack-refs with: peeled fully-peeled sorted 
+7b8ac9e156c2294337ae6dc221296611bf4a1760 refs/heads/develop
+c31dbb0d2b00d30667ddaa61515b40a1c10ed935 refs/heads/feat/CourseFeedback-CRU
+5432b6fc11027e99bc5a94304e0404d5ae72f1bc refs/heads/feat/admin
+f484e874db5909d2ee87ffe7fc596f09387ae90b refs/heads/feat/answer
+683321a759df89d23f32bada52627b6627680fff refs/heads/feat/answer-quiz
+5bcc82584c8bf06e35fc101b22a96f29912d4450 refs/heads/feat/crud-assignment
+30d271cb41512868a73b2366b5f9a7ee8828ebaf refs/heads/feat/hangfire
+b10d426e842fb50e2dbf632786208e2d6711f084 refs/heads/feat/notification-singalR
+90e259dd164efddd5d88883f988a62fc5fc79755 refs/heads/feat/payment
+225470107dac46d71b7f339cc494d6af5196261a refs/heads/feat/payment-by-vnpay
+fe8a72a684d69d012edefc52b28f7bf0bc54bf0a refs/heads/feat/quiz
+e24bfbed1339a7d8be0fd8765658d6a399a42128 refs/heads/feat/rate-limit
+6cbce5b78f56782a94d9f1ef8ddaacb46f747be7 refs/heads/feat/redis
+8a1c56058011eca455876f2be75535daf3bd14a3 refs/heads/feat/report
+4be8d8b4d744eabd8901360610f373b431470260 refs/heads/main
+24130593091ae6285aaec8e891a5573e792d6b0f refs/heads/optimzation
+b6525eaaefd15f26f672197e71a2e742cb215dd0 refs/heads/staging
